@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/a-ghorbani/pocketpal-device-rules/main/schema/rules.v2.schema.json",
   "schema_version": "2.0.0",
   "platform": "ios",
-  "rules_version": "2026-12-02.mobi1",
+  "rules_version": "2026-12-03.mobi3",
   "updated_at": "2026-11-06T00:00:00Z",
   "_status": "v1-partial-measured",
   "_quant_policy": "Q4_K_M is primary for Q4 family on Metal (no Q4_0 fastpath like Android Hex). Metal HAS a Q1_0 fastpath that Android lacks — Bonsai variants are real speed+footprint plays on iOS.",
@@ -397,11 +397,11 @@
           "model": "mobi",
           "display_name": "Mobi",
           "quant": "q4_k_m",
-          "hf_repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
-          "hf_filename": "Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+          "hf_repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
+          "hf_filename": "Huihui-Qwen3.5-4B-abliterated.i1-Q4_K_M.gguf",
           "params": 4205751296,
-          "size_bytes": 2707514688,
-          "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c",
+          "size_bytes": 2707514944,
+          "sha256": "7271e08993f5dbaf9c8fcdaf727c0fb2e42c21beea0d1f27e2a943bed4e81b64",
           "min_ram_gb": 4.5,
           "obs_tg": 10.5,
           "multimodal": true,
@@ -415,6 +415,28 @@
             ]
           },
           "_note": "Mobi default: Qwen3.5-4B abliterated (huihui-ai, Apache-2.0). Replaced by ELDAEON-trained Mobi versions after successful runs."
+        },
+        {
+          "model": "mobi-std",
+          "display_name": "Mobi",
+          "quant": "q4_k_m",
+          "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+          "hf_filename": "Qwen3.5-4B-Q4_K_M.gguf",
+          "params": 4205751296,
+          "size_bytes": 2740937888,
+          "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+          "min_ram_gb": 4.5,
+          "obs_tg": 10.5,
+          "multimodal": true,
+          "mmproj": {
+            "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+            "hf_filename": "mmproj-F16.gguf",
+            "size_bytes": 672423616,
+            "modalities": [
+              "vision"
+            ]
+          },
+          "_note": "Mobi for people who have not confirmed 18+: stock Qwen3.5-4B."
         },
         {
           "model": "smollm3-3b",
@@ -571,13 +593,13 @@
         {
           "model": "mobi",
           "display_name": "Mobi",
-          "quant": "q4_k_m",
-          "hf_repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
-          "hf_filename": "Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+          "quant": "q5_k_m",
+          "hf_repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
+          "hf_filename": "Huihui-Qwen3.5-4B-abliterated.i1-Q5_K_M.gguf",
           "params": 4205751296,
-          "size_bytes": 2707514688,
-          "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c",
-          "min_ram_gb": 4.5,
+          "size_bytes": 3108759104,
+          "sha256": "c91451cb04f87b7e7b0efc2dc649ddbe90a03bd39cf067924137636c5312d489",
+          "min_ram_gb": 6.5,
           "obs_tg": 10.5,
           "multimodal": true,
           "mmproj": {
@@ -590,6 +612,28 @@
             ]
           },
           "_note": "Mobi default: Qwen3.5-4B abliterated (huihui-ai, Apache-2.0). Replaced by ELDAEON-trained Mobi versions after successful runs."
+        },
+        {
+          "model": "mobi-std",
+          "display_name": "Mobi",
+          "quant": "q5_k_m",
+          "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+          "hf_filename": "Qwen3.5-4B-Q5_K_M.gguf",
+          "params": 4205751296,
+          "size_bytes": 3143656608,
+          "sha256": "8814232b85594dcd46c50e5b8b29324a7efe9e746edbe8a3d1df3d3fce7aad39",
+          "min_ram_gb": 6.5,
+          "obs_tg": 10.5,
+          "multimodal": true,
+          "mmproj": {
+            "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+            "hf_filename": "mmproj-F16.gguf",
+            "size_bytes": 672423616,
+            "modalities": [
+              "vision"
+            ]
+          },
+          "_note": "Mobi for people who have not confirmed 18+: stock Qwen3.5-4B."
         },
         {
           "model": "gemma-3-4b",
@@ -768,13 +812,13 @@
         {
           "model": "mobi",
           "display_name": "Mobi",
-          "quant": "q4_k_m",
-          "hf_repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
-          "hf_filename": "Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+          "quant": "q5_k_m",
+          "hf_repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
+          "hf_filename": "Huihui-Qwen3.5-4B-abliterated.i1-Q5_K_M.gguf",
           "params": 4205751296,
-          "size_bytes": 2707514688,
-          "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c",
-          "min_ram_gb": 4.5,
+          "size_bytes": 3108759104,
+          "sha256": "c91451cb04f87b7e7b0efc2dc649ddbe90a03bd39cf067924137636c5312d489",
+          "min_ram_gb": 6.5,
           "obs_tg": 10.5,
           "multimodal": true,
           "mmproj": {
@@ -787,6 +831,28 @@
             ]
           },
           "_note": "Mobi default: Qwen3.5-4B abliterated (huihui-ai, Apache-2.0). Replaced by ELDAEON-trained Mobi versions after successful runs."
+        },
+        {
+          "model": "mobi-std",
+          "display_name": "Mobi",
+          "quant": "q5_k_m",
+          "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+          "hf_filename": "Qwen3.5-4B-Q5_K_M.gguf",
+          "params": 4205751296,
+          "size_bytes": 3143656608,
+          "sha256": "8814232b85594dcd46c50e5b8b29324a7efe9e746edbe8a3d1df3d3fce7aad39",
+          "min_ram_gb": 6.5,
+          "obs_tg": 10.5,
+          "multimodal": true,
+          "mmproj": {
+            "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+            "hf_filename": "mmproj-F16.gguf",
+            "size_bytes": 672423616,
+            "modalities": [
+              "vision"
+            ]
+          },
+          "_note": "Mobi for people who have not confirmed 18+: stock Qwen3.5-4B."
         },
         {
           "model": "gemma-3-4b",
