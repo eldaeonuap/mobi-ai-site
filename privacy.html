@@ -1,0 +1,212 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mobi AI Privacy Policy</title><style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#1b1f2a}h1,h2,h3{line-height:1.25}a{color:#3b5bdb}table{border-collapse:collapse}td,th{border:1px solid #ccd;padding:6px;vertical-align:top}</style></head><body><h1>Mobi AI Privacy Policy</h1>
+<p><strong>Effective date:</strong> 2026-12-03  <strong>Version:</strong> 1.0</p>
+<p>Mobi AI ("Mobi", "the app") is an iOS app published by ELDAEON Inc. ("ELDAEON", "we", "us"). This policy explains what we collect, why, how long we keep it, who can see it, and the choices and rights you have. Questions or requests: <strong>admin@eldaeon.com</strong>.</p>
+<p>Anyone can use Mobi. <strong>Sharing data with us is only available to people 18 and over</strong>, and we collect nothing from anyone who has not confirmed they are 18 or older and chosen to share (see section 12). Mobi is currently available in the <strong>United States</strong> only.</p>
+<hr />
+<h2>1. Summary</h2>
+<ul>
+<li>Mobi runs its AI model <strong>on your iPhone</strong>. You can use every feature of the app whether or not you share data with us.</li>
+<li>When you first open the app you are asked to make an <strong>optional, separate choice</strong>: "Share and improve Mobi" or "Don't share". To choose "Share and improve Mobi" you must first confirm that you are 18 or older. Nothing is uploaded unless you do both. Neither choice affects what you can do in the app.</li>
+<li>If you choose to share, we upload your prompts, the model's responses (including its reasoning and tool calls), the commands Mobi runs on your machines and their output, and some technical details (section 3). We use this to improve Mobi, train and evaluate our AI models, debug, and keep the app safe.</li>
+<li><strong>Your saved computers' credentials are never uploaded.</strong> Passwords, SSH private keys and certificates are stored only in your iPhone Keychain, protected by Face ID.</li>
+<li>Command output can still contain sensitive information. We try to remove obvious secrets automatically before upload, but that filter is not perfect (section 4).</li>
+<li>We do not sell your data, we do not "share" it for advertising, and we do not use it for advertising or tracking.</li>
+<li>You can turn sharing off at any time in Settings, and you can ask us to delete data you already sent (section 9).</li>
+</ul>
+<hr />
+<h2>2. Who is responsible</h2>
+<p>ELDAEON Inc. is the "controller" (in GDPR terms) and the "business" (in CCPA terms) for the data described in this policy. Address: 469 W 2nd Street, Azusa, California, USA. Contact: admin@eldaeon.com.</p>
+<hr />
+<h2>3. What we collect</h2>
+<h3>3.1 If you choose "Don't share" (or have not chosen yet)</h3>
+<p>We collect <strong>nothing</strong> from the app. Your prompts, the model's responses, your saved computers and your command history stay on your device. The AI model runs locally. We do not use analytics, advertising or tracking software in the app.</p>
+<p>Apple, which distributes the app, provides us with standard App Store information (for example sales, downloads and crash reports from users who have opted in to share diagnostics with app developers in their iOS settings). That is governed by Apple's policies, not by this one.</p>
+<h3>3.2 If you choose "Share and improve Mobi"</h3>
+<p>We collect the following ("Shared Data"):</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>What it includes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your prompts</td>
+<td>Every message you write to Mobi.</td>
+</tr>
+<tr>
+<td>Model outputs</td>
+<td>Every response the model generates, including its reasoning and tool calls.</td>
+</tr>
+<tr>
+<td>Agent activity</td>
+<td>Every command the agent runs on your machines, and the output of that command. This commonly includes hostnames, IP addresses, usernames, file names, file contents, logs and settings of the systems you connect to.</td>
+</tr>
+<tr>
+<td>App and device details</td>
+<td>App version, device model, iOS version, model name and model settings.</td>
+</tr>
+<tr>
+<td>Timestamps</td>
+<td>When each item occurred.</td>
+</tr>
+<tr>
+<td>Install ID</td>
+<td>A random identifier created by the app, used to link your Shared Data together and to let you ask for deletion. It is not your name, email address, Apple ID or advertising identifier. It is not created or sent unless you choose to share.</td>
+</tr>
+</tbody>
+</table>
+<p>Like any internet service, our servers receive the network (IP) address of the connection when the app uploads data (uploads pass through Cloudflare's network, see section 6). We do not use it to identify you or to build a profile of you.</p>
+<h3>3.3 What we never collect</h3>
+<ul>
+<li>Passwords, SSH private keys, certificates or passphrases that you save in Mobi's computer list. These stay in the iPhone Keychain behind Face ID and are never uploaded by the app.</li>
+<li>Your name, email address, phone number, Apple ID, contacts, photos, location or advertising identifier. The app does not ask for an account.</li>
+<li>Anything at all from a person who has not confirmed they are 18 or older and chosen "Share and improve Mobi".</li>
+</ul>
+<h3>3.4 Third parties' and sensitive information in command output</h3>
+<p>Because Mobi reads the output of commands on your machines, Shared Data may contain information about <strong>other people</strong> (for example customer records in a database) or <strong>confidential business information</strong>. We do not want sensitive personal information (such as health, financial-account, government ID, biometric, children's or precise location data), and we ask you not to use Mobi with sharing turned on for systems that contain it (see section 13 and the Terms of Service). If such information is included in Shared Data you chose to share, we treat your choice to share as your consent to our processing of it for the purposes in this policy, and you can withdraw that consent as described in section 9.</p>
+<hr />
+<h2>4. Automatic removal of secrets</h2>
+<p>Before upload, the app automatically searches text for patterns of obvious secrets, such as private keys, API tokens, passwords and cloud access keys (for example AWS keys), and removes them. This filter is <strong>best-effort</strong>. It can miss secrets that do not match a known pattern, and it cannot recognise personal or confidential information in general. Turn sharing off before working with anything you would not want ELDAEON staff to be able to read.</p>
+<hr />
+<h2>5. Why we use Shared Data, and our legal bases</h2>
+<p>We use Shared Data only to:</p>
+<ol>
+<li>evaluate and improve Mobi and its features;</li>
+<li>train, fine-tune and evaluate ELDAEON's AI models;</li>
+<li>build evaluation and reinforcement-learning environments and test sets;</li>
+<li>debug and fix problems; and</li>
+<li>detect and prevent misuse and keep the app and our systems safe.</li>
+</ol>
+<p>We do not use Shared Data for advertising, marketing, profiling for advertising, or to make decisions about you. We do not use it to try to identify who you are, and we do not try to re-identify any de-identified dataset.</p>
+<p><strong>Legal bases (EEA, UK and similar laws).</strong> Our legal basis for collecting and using Shared Data for purposes 1 to 3 is your <strong>consent</strong> (GDPR Article 6(1)(a); for any special-category data that may appear in content you chose to share, explicit consent under Article 9(2)(a)). Consent is optional, can be withdrawn at any time, and is not a condition of using the app. For purposes 4 and 5, where they involve Shared Data, we rely on the same consent. For third parties' personal data that appears in Shared Data, our basis is our legitimate interest in improving and securing our products, balanced against their rights; we do not contact those third parties, and providing individual notice to them would involve disproportionate effort (GDPR Article 14(5)(b)). That information reaches us only because you chose to share.</p>
+<hr />
+<h2>6. Who can access Shared Data and who we share it with</h2>
+<ul>
+<li><strong>ELDAEON staff.</strong> Access is restricted to ELDAEON staff who need it for the purposes above. Staff may read individual items, for example to debug a problem or review a model failure.</li>
+<li><strong>Service providers.</strong> Shared Data is stored and processed on servers that ELDAEON owns and operates in ELDAEON's office in California, USA. <strong>Cloudflare</strong> provides network transport: uploads reach our servers over HTTPS through a Cloudflare tunnel, so Cloudflare carries the traffic and may see connection metadata such as IP addresses, but it does not store the content of Shared Data. <strong>Apple</strong> distributes the app through the App Store. We do not currently use other service providers to store or process Shared Data. If we add one, we will update this policy and require it to protect Shared Data to the same standard.</li>
+<li><strong>Legal and safety.</strong> We may disclose data if required by law, to respond to valid legal process, or to protect the rights, safety and property of ELDAEON, our users or others.</li>
+<li><strong>Business transfers.</strong> If ELDAEON is involved in a merger, acquisition or sale of assets, Shared Data may be transferred, subject to this policy (or we will tell you and give you a choice if our practices would change materially).</li>
+<li><strong>No sale, no advertising sharing, no data brokers.</strong> We do not sell Shared Data. We do not "share" personal information for cross-context behavioural advertising. We do not give Shared Data to third parties to train their models. We do not currently release datasets to third parties. If that changes, we will update this policy and ask for your consent again before any dataset that could contain your raw content is released.</li>
+</ul>
+<hr />
+<h2>7. Security</h2>
+<p>Shared Data is sent over HTTPS (encrypted in transit) and stored encrypted at rest on ELDAEON-owned servers in California, and access is limited to authorised ELDAEON staff. Credentials for your saved computers never leave your device. No system is perfectly secure, and we cannot guarantee absolute security. If a breach affects you, we will notify you and regulators as required by law.</p>
+<hr />
+<h2>8. How long we keep data</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raw Shared Data (prompts, outputs, commands, output, technical details, install ID)</td>
+<td>Up to <strong>3 years</strong> from the date it was collected, or until you ask us to delete it, whichever is sooner. After that it is deleted or irreversibly de-identified (see below).</td>
+</tr>
+<tr>
+<td>Datasets and test sets we build from Shared Data</td>
+<td>Kept with the install ID attached for as long as the underlying raw data is kept, so that we can honour deletion requests. After the 3-year period a dataset is either deleted or, if we retain it, de-identified: the install ID is removed and we apply further filtering to remove personal identifiers. De-identified datasets may be kept as long as they remain useful for research, evaluation and safety.</td>
+</tr>
+<tr>
+<td>AI models trained or fine-tuned using Shared Data</td>
+<td>May be kept as long as they are in use. A trained model does not store your data as a retrievable record, and individual data points generally cannot be removed from a model that has already been trained. Turning sharing off, or deleting your data, stops future use; it does not undo training that was completed earlier.</td>
+</tr>
+<tr>
+<td>Deletion requests and consent records</td>
+<td>Kept as long as needed to prove we honoured your request and your choices (these do not include your content).</td>
+</tr>
+<tr>
+<td>Backups</td>
+<td>Deleted data is removed from backups within 90 days.</td>
+</tr>
+</tbody>
+</table>
+<p>We keep data no longer than reasonably necessary for the purposes in section 5 and the periods above. Where law requires a different period, the law prevails.</p>
+<hr />
+<h2>9. Your choices and rights</h2>
+<h3>9.1 Everyone</h3>
+<ul>
+<li><strong>Change your mind in Settings.</strong> Settings &gt; Data Sharing lets you switch sharing off at any time. This stops all future collection. Switching it on again requires a fresh confirmation.</li>
+<li><strong>Delete data you already sent.</strong> Use the in-app "Delete my shared data" button (Settings &gt; Data Sharing). It deletes Shared Data linked to your install ID. You can also email <strong>admin@eldaeon.com</strong> and include the install ID shown in Settings. Because we do not know who you are, we need the install ID to find your data. If you delete the app and reinstall, you get a new install ID and we cannot connect the old data to you unless you saved the old ID.</li>
+<li><strong>Get a copy.</strong> Email us with your install ID and we will send you a copy of the Shared Data linked to it.</li>
+<li>We act on requests within <strong>30 days</strong> (45 days, with notice, where the law permits an extension). We may need to verify that you control the install ID, for example by asking you to send the request from within the app. We will not discriminate against you for using these rights.</li>
+<li>Deletion removes the raw data and the dataset records we can find by install ID. See section 8 about models that were already trained.</li>
+</ul>
+<h3>9.2 EEA, UK and Switzerland (GDPR / UK GDPR)</h3>
+<p>You have the right to access, rectify, erase, restrict and object to processing, to data portability, and to withdraw consent at any time without affecting the lawfulness of processing before withdrawal. You also have the right to complain to your local data protection authority (in the UK, the Information Commissioner's Office). Because Shared Data is pseudonymous, we may not be able to identify you without your install ID (GDPR Article 11); providing it lets us act on your request.</p>
+<p><strong>Availability and international transfers.</strong> Mobi 1.0 is offered only in the United States, and Shared Data is stored in the United States. If you use Mobi from another country, you do so at your own initiative, the data is sent from your device to our servers in California (through Cloudflare), and that country's laws may give you rights we cannot fully honour. The US may not offer the same level of data protection as your country. By choosing "Share and improve Mobi" you explicitly consent to this transfer after having been told of that risk.</p>
+<h3>9.3 California and other US states</h3>
+<p>Under the California Consumer Privacy Act as amended (CCPA/CPRA) and similar laws in other states, you may have the right to know, access, correct and delete personal information, to opt out of sale or sharing, to limit use of sensitive personal information, to appeal a decision on your request, and not to be discriminated against. You can submit a request as described in 9.1 or through an authorised agent (we may ask for proof of authority and the install ID). If we decline a request, you may appeal by replying to our response; if you are still dissatisfied, you may contact your state attorney general.</p>
+<p><strong>CCPA notice at collection (categories collected only if you choose to share):</strong></p>
+<table>
+<thead>
+<tr>
+<th>CCPA category</th>
+<th>Examples in Mobi</th>
+<th>Purposes</th>
+<th>Sold or shared?</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identifiers</td>
+<td>Random install ID</td>
+<td>Linking data, deletion requests</td>
+<td>No</td>
+<td>See section 8</td>
+</tr>
+<tr>
+<td>Internet or other electronic network activity</td>
+<td>Prompts, commands run, timestamps, app usage</td>
+<td>Evaluation, improvement, AI training, debugging, safety</td>
+<td>No</td>
+<td>See section 8</td>
+</tr>
+<tr>
+<td>Content of communications / user content (not a defined CCPA category; disclosed for completeness)</td>
+<td>Prompts, model responses, command output</td>
+<td>Same as above</td>
+<td>No</td>
+<td>See section 8</td>
+</tr>
+<tr>
+<td>Device and technical information</td>
+<td>App version, device model, iOS version, model name and settings</td>
+<td>Debugging, compatibility, evaluation</td>
+<td>No</td>
+<td>See section 8</td>
+</tr>
+<tr>
+<td>Sensitive personal information</td>
+<td>We do not intentionally collect it. It could appear incidentally in command output, for example passwords or account credentials that evade our filter, or other sensitive data in files.</td>
+<td>Only the purposes in section 5, based on your consent</td>
+<td>No</td>
+<td>See section 8</td>
+</tr>
+</tbody>
+</table>
+<p>We have not sold or shared personal information in the past 12 months. We do not knowingly collect personal information from anyone under 18, and we do not sell or share the personal information of anyone under 18. Because the app does not use cookies or advertising technologies, there is nothing to opt out of; browser-based opt-out signals such as Global Privacy Control do not apply to this app. California's "Shine the Light" law: we do not disclose personal information to third parties for their direct marketing.</p>
+<hr />
+<h2>10. Automated decisions</h2>
+<p>We do not make decisions that have legal or similarly significant effects on you based on Shared Data. The on-device model produces suggestions and commands that run only on the machines you connect, and destructive actions require your approval.</p>
+<hr />
+<h2>11. Third-party AI models</h2>
+<p>The AI model in Mobi (for example an open-weight model such as Qwen) runs <strong>locally on your device</strong>. Your prompts and your machines' output are not sent to a third-party AI provider by the app. The model is made by third parties and licensed to you under their licence terms.</p>
+<hr />
+<h2>12. Children</h2>
+<p>Mobi can be used by people of any age, <strong>but data sharing is limited to people 18 and over</strong>. The app does not let anyone choose "Share and improve Mobi" until they confirm they are 18 or older. People under 18 can use every feature with sharing off, and in that case we collect nothing from them. Mobi is not directed to children, and because nothing is collected from anyone who has not confirmed they are 18 or older and chosen to share, we do not knowingly collect personal information from children under 13 and the Children's Online Privacy Protection Act (COPPA) is not triggered. We do not knowingly collect personal information from anyone under 18. If we learn that we have collected personal information from someone under 18 (for example because the confirmation was untrue), we will delete it. If you believe this has happened, email admin@eldaeon.com with the install ID (Settings &gt; Data Sharing) and we will delete the data.</p>
+<hr />
+<h2>13. Sensitive work and regulated data</h2>
+<p>Please turn sharing off (or do not use Mobi) when working on systems that contain health, financial-account, government ID, biometric or children's data, trade secrets of someone else, data you are contractually or legally prohibited from sharing, or any system you are not authorised to use. You, not ELDAEON, decide what to share, and you must have the right to share it. See the Terms of Service.</p>
+<hr />
+<h2>14. Changes to this policy</h2>
+<p>We will post updates here with a new effective date and version number. If a change makes our use of Shared Data materially broader (for example a new purpose or a new category of recipient), we will ask you to choose again in the app before applying it to your data; changes that are less significant take effect when posted or as stated in the notice. Earlier versions are available on request.</p>
+<hr />
+<h2>15. Contact</h2>
+<p>ELDAEON Inc. — admin@eldaeon.com — eldaeon.com</p>
+<p>For privacy requests please include your install ID (Settings &gt; Data Sharing).</p></body></html>
