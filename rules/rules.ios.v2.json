@@ -2,8 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/a-ghorbani/pocketpal-device-rules/main/schema/rules.v2.schema.json",
   "schema_version": "2.0.0",
   "platform": "ios",
-  "rules_version": "2026-12-03.mobi3",
-  "updated_at": "2026-11-06T00:00:00Z",
+  "rules_version": "2026-12-09.mobi4",
+  "updated_at": "2026-12-09T00:00:00Z",
   "_status": "v1-partial-measured",
   "_quant_policy": "Q4_K_M is primary for Q4 family on Metal (no Q4_0 fastpath like Android Hex). Metal HAS a Q1_0 fastpath that Android lacks — Bonsai variants are real speed+footprint plays on iOS.",
   "_selection_policy": {
@@ -617,11 +617,11 @@
           "model": "mobi-std",
           "display_name": "Mobi",
           "quant": "q5_k_m",
-          "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
-          "hf_filename": "Qwen3.5-4B-Q5_K_M.gguf",
+          "hf_repo": "SanjAIWorks/Mobi-4B-GGUF",
+          "hf_filename": "Mobi-4B-Q5_K_M.gguf",
           "params": 4205751296,
-          "size_bytes": 3143656608,
-          "sha256": "8814232b85594dcd46c50e5b8b29324a7efe9e746edbe8a3d1df3d3fce7aad39",
+          "size_bytes": 3074987008,
+          "sha256": "ee804d48849302d406abbd39260887dfa5c29fca8a51f5f3d6a1c6500e346ad7",
           "min_ram_gb": 6.5,
           "obs_tg": 10.5,
           "multimodal": true,
@@ -633,7 +633,7 @@
               "vision"
             ]
           },
-          "_note": "Mobi for people who have not confirmed 18+: stock Qwen3.5-4B."
+          "_note": "Mobi-4B (ELDAEON distilled from Qwen3.5-4B), 2026-12-09. Vision projector stays the Qwen3.5-4B one (same architecture)."
         },
         {
           "model": "gemma-3-4b",
@@ -836,11 +836,11 @@
           "model": "mobi-std",
           "display_name": "Mobi",
           "quant": "q5_k_m",
-          "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
-          "hf_filename": "Qwen3.5-4B-Q5_K_M.gguf",
+          "hf_repo": "SanjAIWorks/Mobi-4B-GGUF",
+          "hf_filename": "Mobi-4B-Q5_K_M.gguf",
           "params": 4205751296,
-          "size_bytes": 3143656608,
-          "sha256": "8814232b85594dcd46c50e5b8b29324a7efe9e746edbe8a3d1df3d3fce7aad39",
+          "size_bytes": 3074987008,
+          "sha256": "ee804d48849302d406abbd39260887dfa5c29fca8a51f5f3d6a1c6500e346ad7",
           "min_ram_gb": 6.5,
           "obs_tg": 10.5,
           "multimodal": true,
@@ -852,7 +852,7 @@
               "vision"
             ]
           },
-          "_note": "Mobi for people who have not confirmed 18+: stock Qwen3.5-4B."
+          "_note": "Mobi-4B (ELDAEON distilled from Qwen3.5-4B), 2026-12-09. Vision projector stays the Qwen3.5-4B one (same architecture)."
         },
         {
           "model": "gemma-3-4b",
